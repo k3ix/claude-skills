@@ -1,0 +1,9 @@
+{
+  "approval": "^(yes|yep|ok|okay|go|go ahead|do it|sure|sounds good|lgtm)[\\s.!,]*$",
+  "correction": "\\b(no|not what|don't|stop|wait|again|why did you|i said|already told|wrong|i didn't ask|remember)\\b",
+  "metrics": {
+    "status_polls": "how is it going|are you stuck|still running\\?|any progress",
+    "re_asked": "i already (said|told)|as i said|how many times",
+    "not_understood": "i don't (understand|get)|unclear|explain (again|in more detail)|what do you mean"
+  }
+}
